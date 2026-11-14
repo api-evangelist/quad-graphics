@@ -5,6 +5,9 @@ artifacts:
   authentication/quad-graphics-authentication.yml:
     method: searched
     evidence: declared in the artifact
+  eligibility/quad-graphics-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
@@ -14,10 +17,13 @@ artifacts:
   heartbeat/2026-11-06.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
+    method: unknown
+    evidence: no authorship recorded
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -83,6 +89,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   llms/quad-graphics-llms.txt:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
@@ -104,6 +113,9 @@ artifacts:
   press/2026-05-25-05-99-1.md:
     method: unknown
     evidence: no authorship recorded
+  privacy/quad-graphics-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/quad-graphics-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -125,6 +137,9 @@ artifacts:
   security/quad-graphics-domain-security.yml:
     method: unknown
     evidence: no authorship recorded
+  terms/quad-graphics-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
   well-known/quad-graphics-b2c-openid-configuration.json:
     method: unknown
     evidence: no authorship recorded
